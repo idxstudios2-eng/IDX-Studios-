@@ -1,0 +1,6 @@
+[[headers]]
+for = "/*"
+
+[headers.values]
+X-Frame-Options = ""
+Content-Security-Policy = ""
